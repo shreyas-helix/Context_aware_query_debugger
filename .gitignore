@@ -1,0 +1,64 @@
+# Project-specific files to exclude
+README 2.md
+PHOTO-2025-05-01-03-01-48.jpg
+Chell__Context_Aware_Query_Driven_Debugging_of_Logical_Errors_in_Small_Language_Models_for_Python_Data_Analysis.pdf
+Chell__Context_Aware_Query_Driven_Debugging_of_Logical_Errors_in_Small_Language_Models_for_Python_Data_Analysis (2).pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+*.egg-link
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Environment variables / secrets
+.env*
+*.env
+secrets.yaml
+secrets.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Model weights and checkpoints (large binary files)
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+checkpoints/
+runs/
+wandb/
+lightning_logs/
+
+# FAISS indexes
+*.faiss
+*.index
+
+# Results / outputs (generated, not source)
+results/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
